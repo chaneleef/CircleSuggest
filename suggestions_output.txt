@@ -1,0 +1,82 @@
+Network: 30 users, 103 follows, 4 communities
+
+Suggestions for s01 - Ravi Menon
+
+1. s06 - Lina Haddad   (score 11)
+   - You both follow Tess Oduya, Marco Bellini, Owen Brooks and Nadia Petrova.
+   - You both like robotics.
+   - You're in the same community of the network.
+   - You can already reach them in 2 steps: Ravi Menon -> Tess Oduya -> Lina Haddad.
+
+2. s07 - Jae Park   (score 5)
+   - You both follow Marco Bellini and Nadia Petrova.
+   - You're in the same community of the network.
+   - You can already reach them in 2 steps: Ravi Menon -> Tess Oduya -> Jae Park.
+
+3. s23 - Noor Hassan   (score 4)
+   - You both follow Tess Oduya and Nadia Petrova.
+   - You can already reach them in 3 steps: Ravi Menon -> Nadia Petrova -> Sam Whitaker -> Noor Hassan.
+
+4. s28 - Amira Yusuf   (score 4)
+   - You both follow Tess Oduya and Owen Brooks.
+   - You can already reach them in 3 steps: Ravi Menon -> Owen Brooks -> Ella Novak -> Amira Yusuf.
+
+5. s04 - Hana Sato   (score 4)
+   - You both follow Tess Oduya.
+   - You both like chess.
+   - You can already reach them in 2 steps: Ravi Menon -> Nadia Petrova -> Hana Sato.
+
+Suggestions for s12 - Zara Ahmed
+
+1. s16 - Ella Novak   (score 5)
+   - You both follow Ruby Lang.
+   - You both like singing.
+   - You're in the same community of the network.
+   - You can already reach them in 2 steps: Zara Ahmed -> Kofi Mensah -> Ella Novak.
+
+2. s11 - Leo Fischer   (score 3)
+   - You both follow Kofi Mensah.
+   - You're in the same community of the network.
+   - They already follow you, so following back would make it mutual.
+   - You can already reach them in 3 steps: Zara Ahmed -> Kofi Mensah -> Ella Novak -> Leo Fischer.
+
+3. s09 - Theo Grant   (score 3)
+   - You both like songwriting.
+   - You're in the same community of the network.
+   - They already follow you, so following back would make it mutual.
+   - You can already reach them in 2 steps: Zara Ahmed -> Kofi Mensah -> Theo Grant.
+
+4. s08 - Nadia Petrova   (score 2)
+   - You both follow Hana Sato.
+   - You can already reach them in 2 steps: Zara Ahmed -> Ravi Menon -> Nadia Petrova.
+
+5. s27 - Liam Walsh   (score 2)
+   - You both follow Hana Sato.
+   - You can already reach them in 3 steps: Zara Ahmed -> Kofi Mensah -> Priya Raman -> Liam Walsh.
+
+Suggestions for s20 - Mei Lin
+
+1. s17 - Sam Whitaker   (score 7)
+   - You both follow Diego Alvarez and Fatima Diallo.
+   - You both like hiking.
+   - You're in the same community of the network.
+   - You can already reach them in 2 steps: Mei Lin -> Priya Raman -> Sam Whitaker.
+
+2. s21 - Aaron Cole   (score 5)
+   - You both follow Priya Raman and Fatima Diallo.
+   - You're in the same community of the network.
+   - You can already reach them in 3 steps: Mei Lin -> Priya Raman -> Sam Whitaker -> Aaron Cole.
+
+3. s23 - Noor Hassan   (score 3)
+   - You both like sustainability.
+   - You're in the same community of the network.
+   - You can already reach them in 2 steps: Mei Lin -> Diego Alvarez -> Noor Hassan.
+
+4. s03 - Marco Bellini   (score 2)
+   - You both follow Fatima Diallo.
+   - You can already reach them in 5 steps: Mei Lin -> Priya Raman -> Leo Fischer -> Zara Ahmed -> Ravi Menon -> Marco Bellini.
+
+5. s15 - Kofi Mensah   (score 2)
+   - You both follow Priya Raman.
+   - You can already reach them in 3 steps: Mei Lin -> Priya Raman -> Leo Fischer -> Kofi Mensah.
+
